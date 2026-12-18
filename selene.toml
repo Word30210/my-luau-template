@@ -1,0 +1,18 @@
+std = "roblox"
+exclude = ["*_packages/"]
+
+[lints]
+empty_if = "deny"
+empty_loop = "deny"
+high_cyclomatic_complexity = "warn"
+mixed_table = "allow"
+multiple_statements = "deny"
+parenthese_conditions = "deny"
+unscoped_variables = "deny"
+
+roblox_manual_fromscale_or_fromoffset = "allow"
+roblox_suspicious_udim2_new = "deny"
+
+[config]
+empty_if = { comments_count = true }
+empty_loop = { comments_count = true }

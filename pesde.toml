@@ -1,0 +1,8 @@
+name = "word30210/bubble_tea"
+version = "0.1.0"
+
+[target]
+environment = "roblox"
+
+[indices]
+default = "https://github.com/pesde-pkg/index"

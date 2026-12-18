@@ -1,0 +1,12 @@
+# rojo
+**/sourcemap.json
+**/build.project.json
+**/*.rbxl
+**/*.rbxlx
+
+# pesde
+**/.pesde
+**/*_packages
+
+# env
+/.env

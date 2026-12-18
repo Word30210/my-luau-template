@@ -1,0 +1,5 @@
+[tools]
+"github:JohnnyMorganz/StyLua" = "2.7.0"
+"github:Kampfkarren/selene" = "0.32.0"
+"github:luau-lang/lute" = "1.0.0"
+"github:JohnnyMorganz/luau-lsp" = "1.71.0"

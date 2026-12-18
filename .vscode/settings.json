@@ -1,0 +1,17 @@
+{
+    "files.eol": "\n",
+    "editor.formatOnPaste": false,
+    "editor.formatOnSave": false,
+    "luau-lsp.platform.type": "roblox",
+    "luau-lsp.fflags.enableNewSolver": true,
+    "luau-lsp.fflags.override": {
+		"LuauTarjanChildLimit": "160000",
+		"LuauSubtypingIterationLimit": "100000",
+		"LuauTypeInferIterationLimit": "1000000"
+	},
+    "[luau]": {
+        "editor.formatOnPaste": true,
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "JohnnyMorganz.stylua"
+    },
+}

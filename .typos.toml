@@ -1,0 +1,3 @@
+[default.extend-words]
+# selene lint name: https://kampfkarren.github.io/selene/lints/parenthese_conditions.html
+parenthese = "parenthese"
