@@ -1,8 +1,8 @@
-name = "word30210/bubble_tea"
+name = "scope/name"
 version = "0.1.0"
 
 [target]
-environment = "roblox"
+environment = "luau"
 
 [indices]
 default = "https://github.com/pesde-pkg/index"
